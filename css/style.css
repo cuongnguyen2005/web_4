@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 50px;
+}
+
+body {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-size: .35rem;
+    border: none;
+    border-radius: 0.2rem;
+    color: #fff;
+    width: 100%;
+    cursor: pointer;
+}
+
+.page {
+    position: relative;
+    width: 100%;
+    max-width: 10rem;
+    background: #000;
+    color: #fff;
+    margin: 0 auto;
+    font-size: .35rem;
+}
+
+/* contact */
+.contact {
+    position: sticky;
+    position: fixed;
+    top: 2.5rem;
+    right: calc((100vw - 10rem) / 2 + 0.5%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    z-index: 2;
+}
+
+.contact .contact-icon,
+.contact .install {
+    width: 1.3rem;
+}
+
+/* header */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    max-width: 10rem;
+    z-index: 1;
+}
+
+/* container */
+.download-list {
+    padding: 0.25rem;
+}
+
+.download-list .list-content {
+    height: 1.2rem;
+    padding: 0 0.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.download-list .list-left,
+.download-list .list-right {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.download-list .list-left .line {
+    display: flex;
+    align-items: end;
+    padding: 0.1rem;
+}
+
+.download-list .list-left .line .line-icon {
+    border-radius: 2px;
+    margin: 0 2px;
+    width: 4px;
+    background-color: #04be02;
+    height: 12px;
+}
+
+.download-list .list-left .line .line-2 {
+    height: 14px;
+}
+
+.download-list .list-left .line .line-3 {
+    height: 16px;
+}
+
+.download-list .list-right span {
+    color: #04be02;
+}
+
+.download-list .list-right button {
+    background-color: #1678ff;
+    height: 0.8rem;
+    padding: 0 .32rem;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slide-list {
+    display: flex;
+    position: relative;
+    transition: left 0.5s ease;
+    left: 0;
+    width: 100%;
+}
+
+.slide-img {
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+}
+
+.dots {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.dots li {
+    list-style: none;
+    width: .16rem;
+    height: .16rem;
+    border-radius: 50%;
+    background: #ebedf0;
+    margin: 0 .16rem;
+    cursor: pointer;
+}
+
+.dots li.active {
+    background: #1989fa;
+}
+
+/* footer */
+footer {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 10rem;
+    bottom: 0;
+    background-color: #0009;
+    padding: 0.25rem;
+    box-sizing: border-box;
+}
+
+.footer-btn {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+
+}
+
+.footer-btn .footer-bubble {
+    position: absolute;
+    bottom: 100%;
+    transform: translateY(-5px);
+    background-color: #ea4e3d;
+    padding: .16rem .25rem;
+    font-size: 0.29rem;
+    border-top-left-radius: 0.2rem;
+    border-top-right-radius: 0.2rem;
+    border-bottom-right-radius: 0.2rem;
+    white-space: nowrap;
+    left: auto;
+    right: 0;
+    z-index: 10;
+}
+
+.footer-btn .footer-bubble::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 8px 8px 0 0;
+    border-color: #ea4e3d transparent transparent transparent;
+}
+
+.footer-btn button {
+    height: 0.9rem;
+    padding: 0 0.25rem;
+}
+
+.footer-btn button.button-1 {
+    background-color: #1678ff;
+}
+
+.footer-btn button.button-2 {
+    background-color: #ffaa09;
+}
+
+@media (max-width: 480px) {
+    html {
+        font-size: calc(100vw / 10);
+    }
+}
